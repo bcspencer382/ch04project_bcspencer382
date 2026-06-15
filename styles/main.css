@@ -1,0 +1,37 @@
+/* Brittany Spencer 06/15/2026 */
+
+body {
+        display: grid;
+        grid-template-areas:
+                "header"
+                "nav"
+                "main"
+                "footer";
+        font-family: Arial, sans-serif;
+        margin: 0;
+}
+
+header {grid-area: header;
+background-color: #4c56af; text-align: center; padding: 20px}
+nav {grid-area: nav; background-color:crimson}
+
+nav ul {display: flex; justify-content: center; list-style: none; padding: 10px; margin: 0; gap: 20px}
+nav a:hover {background-color:black; border-radius: 5px; color: white; padding: 5px}
+main {grid-area: main; padding: 20px}
+footer {grid-area: footer; background-color: #4c56af; text-align: center; padding: 20px; color: white}
+
+/*Image flex section*/
+#image-flex {display: flex; gap: 15px; flex-wrap: wrap; justify-content: center}
+
+figure {width: 200px; text-align: center}
+
+/*Responsive Images*/
+img {width: 100%; height: auto; border-radius: 10px}
+
+/*Small Screens*/
+@media screen and (max-width: 600px) {
+        nav ul {flex-direction: column; gap: 10px}
+        figure {width: 100%}
+}
+
+header, nav, main, footer {color: white; font-size: 1.2em}
